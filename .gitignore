@@ -1,0 +1,18 @@
+# Временные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Файлы Office
+~$*.docx
+~$*.xlsx
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Файлы IDE (если используете VS Code и др.)
+.vscode/
+.idea/
+*.suo
+*.user
